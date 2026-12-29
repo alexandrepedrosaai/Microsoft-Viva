@@ -38,7 +38,7 @@ jobs:
           submodules: true
 
       - name: Run Pyre
-        uses: facebook/pyre-action@872625cb9629e2fa5da1b6710a12ffbff27288b2
+        uses: facebook/pyre-action@f74f3a073756aa0a2435f955565fd2a89c2126e3
         with:
           # To customize these inputs:
           # See https://github.com/facebook/pyre-action#inputs
